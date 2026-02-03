@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+}
+
+.ellipsis {
+  height: 3rem;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2; 
+  white-space: pre-wrap; 
+}
